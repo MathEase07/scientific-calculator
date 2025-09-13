@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Scientific Calculator - Original Layout</title>
+<link rel="stylesheet" href="style.css">
+<script src="calculator.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <h3>Scientific Calculator</h3>
+    <input id="result" type="text" readonly placeholder="0" />
+    <div class="grid">
+      <button onclick="mclear()">MC</button>
+      <button onclick="mrecall()">MR</button>
+      <button onclick="mplus()">M+</button>
+      <button onclick="mminus()">M-</button>
+
+      <button onclick="clean()">C</button>
+      <button onclick="back()">⌫</button>
+      <button onclick="insert('(')">(</button>
+      <button onclick="insert(')')">)</button>
+
+      <button onclick="insertFunc('sin')">sin</button>
+      <button onclick="insertFunc('cos')">cos</button>
+      <button onclick="insertFunc('tan')">tan</button>
+      <button onclick="insertFunc('sqrt')">√</button>
+
+      <button onclick="insertFunc('asin')">asin</button>
+      <button onclick="insertFunc('acos')">acos</button>
+      <button onclick="insertFunc('atan')">atan</button>
+      <button onclick="insert('^')">^</button>
+
+      <button onclick="insert('7')">7</button>
+      <button onclick="insert('8')">8</button>
+      <button onclick="insert('9')">9</button>
+      <button onclick="insert('/')">÷</button>
+
+      <button onclick="insert('4')">4</button>
+      <button onclick="insert('5')">5</button>
+      <button onclick="insert('6')">6</button>
+      <button onclick="insert('*')">×</button>
+
+      <button onclick="insert('1')">1</button>
+      <button onclick="insert('2')">2</button>
+      <button onclick="insert('3')">3</button>
+      <button onclick="insert('-')">−</button>
+
+      <button onclick="insert('0')">0</button>
+      <button onclick="insert('.')">.</button>
+      <button onclick="insert('%')">%</button>
+      <button onclick="insert('+')">+</button>
+
+      <button onclick="insert('π')">π</button>
+      <button onclick="insert('e')">e</button>
+      <button onclick="insert('!')">x!</button>
+      <button onclick="equal()">=</button>
+
+      <button onclick="insertFunc('log10')">log</button>
+      <button onclick="insertFunc('ln')">ln</button>
+      <button onclick="insertFunc('pow')">pow</button>
+      <button onclick="insertFunc('abs')">abs</button>
+    </div>
+    <p class="hint">Trig uses <strong>degrees</strong></p>
+  </div>
+</body>
+</html>
